@@ -1,0 +1,22 @@
+.container-1 {
+  width: 1450px;
+  height: 800px;
+  display: grid;
+  justify-self: center;
+  align-self: center;
+  grid-template-columns: repeat(1, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  background-color: aqua;
+}
+.box-1 {
+  background-color: black;
+  grid-column: 1/2;
+  grid-row: 1/2;
+  text-align: center;
+}
+.box-2 {
+  background-color: rgb(6, 62, 158);
+  grid-column: 1/2;
+  grid-row: 2/3;
+  text-align: center;
+}
